@@ -38,6 +38,12 @@ pequenos negócios, em necessidades específicas e com potencial de adaptação 
 | [Aurum Atlas](projects/aurum-atlas.md) | Protótipo de painel local que liga projetos, contexto, uso de IA e decisões revisadas. |
 | [Outras capacidades](projects/capacidades.md) | Scripts de apoio operacional em Python e produção de peças de divulgação. |
 
+## Soluções para clientes
+
+| Projeto | Em uma linha |
+|---|---|
+| [Presença digital e operação para um negócio de bem-estar](projects/cliente-bem-estar.md) | Site por público, calculadora de orçamento com proposta em PDF, peças de divulgação e scripts de apoio. |
+
 ## Em breve
 
 - Novos estudos de caso sobre desenvolvimento assistido por IA.
