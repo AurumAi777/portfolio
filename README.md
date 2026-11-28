@@ -32,6 +32,8 @@ pequenos negócios, em necessidades específicas e com potencial de adaptação 
 | Projeto | Em uma linha |
 |---|---|
 | [Auris](projects/auris.md) | Atendente de IA multicanal que responde, qualifica, agenda e faz follow-up para pequenos negócios. |
+| [AETHER](projects/aether.md) | Bot de trading algorítmico em Python, com reconciliação de posições, trava de segurança e validação offline. Ainda sem operação com capital real. |
+| [GestorVoz](projects/gestorvoz.md) | App de controle financeiro por voz e foto, com agente de IA e resumo mensal calculado por código. |
 | [Ernanes](projects/ernanes.md) | Painel local que reúne o estado de vários projetos e um agente de IA que só age com aprovação. |
 | [Aurum Atlas](projects/aurum-atlas.md) | Protótipo de painel local que liga projetos, contexto, uso de IA e decisões revisadas. |
 | [Outras capacidades](projects/capacidades.md) | Scripts de apoio operacional em Python e produção de peças de divulgação. |
