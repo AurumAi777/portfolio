@@ -1,6 +1,6 @@
-# Presença digital e operação para um negócio de bem-estar
+# Presença digital e operação para Issamu
 
-**Tipo:** estudo de caso · **Contexto:** solução para cliente de pequeno porte (nome não divulgado), projeto da Aurum
+**Tipo:** estudo de caso · **Contexto:** solução para Issamu, projeto da Aurum
 
 ## Problema
 Um pequeno negócio de bem-estar atende dois públicos, empresas e clientes particulares. Ele precisava de presença online para cada público, de um jeito mais rápido de montar orçamentos e propostas e de material para divulgar os serviços.
